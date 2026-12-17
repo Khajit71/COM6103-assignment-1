@@ -1,0 +1,8 @@
+metric,value
+original rows,205.0
+clean rows,201.0
+train rows,160.0
+test rows,41.0
+regression MAE,4176.272881108064
+baseline MAE,7953.170731707317
+regression R-squared,0.7245780486466739

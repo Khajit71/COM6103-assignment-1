@@ -1,0 +1,59 @@
+Original shape: (205, 26)
+          make aspiration  engine_size    price
+0  alfa-romero        std          130  13495.0
+1  alfa-romero        std          130  16500.0
+2  alfa-romero        std          152  16500.0
+3         audi        std          109  13950.0
+4         audi        std          136  17450.0
+Missing values in original data:
+symboling             0
+normalized_losses    41
+make                  0
+fuel_type             0
+aspiration            0
+num_doors             2
+body_style            0
+drive_wheels          0
+engine_location       0
+wheel_base            0
+length                0
+width                 0
+height                0
+curb_weight           0
+engine_type           0
+num_cylinders         0
+engine_size           0
+fuel_system           0
+bore                  4
+stroke                4
+compression_ratio     0
+horsepower            2
+peak_rpm              2
+city_mpg              0
+highway_mpg           0
+price                 4
+dtype: int64
+Exact duplicate rows: 0
+Rows remaining: 201
+Rows removed: 4
+Recorded price summary:
+count      201.000000
+mean     13207.129353
+std       7947.066342
+min       5118.000000
+25%       7775.000000
+50%      10295.000000
+75%      16500.000000
+max      45400.000000
+Name: price, dtype: float64
+            count      mean   median
+aspiration                          
+Standard      165  12542.18   9538.0
+Turbo          36  16254.81  15686.0
+Training rows: 160
+Testing rows: 41
+Model slope: 148.26
+Model intercept: -5912.01
+Regression MAE: 4176.27
+Baseline MAE: 7953.17
+Regression R-squared: 0.725
