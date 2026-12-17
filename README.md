@@ -9,7 +9,6 @@
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-jupyter notebook
 ```
 4. Open analysis.ipynb. Run each code cell in order.
 
