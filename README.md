@@ -1,4 +1,3 @@
-
 ## How to setup on MacOS
 
 1. Extract this ZIP. Open the extracted COM6103 folder in VS Code.
@@ -8,9 +7,8 @@
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install pandas matplotlib scikit-learn
 ```
-4. Open analysis.ipynb. Run each code cell in order.
 
 ## Questions
 
